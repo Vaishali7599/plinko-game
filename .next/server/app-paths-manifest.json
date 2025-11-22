@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/api/rounds/commit/route": "app/api/rounds/commit/route.js",
+  "/api/rounds/[id]/reveal/route": "app/api/rounds/[id]/reveal/route.js",
+  "/api/rounds/[id]/start/route": "app/api/rounds/[id]/start/route.js"
+}

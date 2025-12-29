@@ -1,11 +1,6 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
-  "/api/rounds/[id]/route": "app/api/rounds/[id]/route.js",
-  "/api/rounds/commit/route": "app/api/rounds/commit/route.js",
-  "/api/rounds/[id]/start/route": "app/api/rounds/[id]/start/route.js",
-  "/api/rounds/route": "app/api/rounds/route.js",
-  "/api/verify/route": "app/api/verify/route.js",
   "/page": "app/page.js",
-  "/api/rounds/[id]/reveal/route": "app/api/rounds/[id]/reveal/route.js",
-  "/verify/page": "app/verify/page.js"
+  "/api/rounds/[id]/start/route": "app/api/rounds/[id]/start/route.js",
+  "/api/rounds/commit/route": "app/api/rounds/commit/route.js",
+  "/api/rounds/[id]/reveal/route": "app/api/rounds/[id]/reveal/route.js"
 }

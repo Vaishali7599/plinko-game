@@ -1,4 +1,4 @@
-// File: C:\Users\DELL\Downloads\plinko-fair\src\app\layout.tsx
+// File: C:\Users\amitv\Downloads\plinko-game\src\app\layout.tsx
 import * as entry from '../../../src/app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

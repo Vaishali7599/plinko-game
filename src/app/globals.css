@@ -31,6 +31,16 @@ button {
   overflow: hidden;
 }
 
+.controls {
+  position: relative;
+  z-index: 50;
+}
+
+canvas {
+  pointer-events: none;
+}
+
+
 .confetti-piece {
   position: absolute;
   width: 6px;
